@@ -1,0 +1,29 @@
+<div>
+    
+<textarea id="textarea"></textarea>
+    <p id="limit"></p>
+</div>
+
+<script>
+    let textarea=document.getElementById("textarea")
+    let limit=document.getElementById("limit")
+    let max=200
+
+    textarea.addEventListener("keyup",function()
+{
+    let count=textarea.value.length
+
+    if(count>max)
+{
+limit.textContent="Crossed"
+textarea.value = textarea.value.substring(0, max)
+}
+else
+{
+    limit.textContent= count + "/" + max + " characters"
+
+    
+}
+
+})
+</script>
